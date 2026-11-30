@@ -20,7 +20,7 @@ spec:
         fsGroup: 999
       containers:
       - name: postgres
-        image: postgres:18-alpine
+        image: postgres:19-alpine
         securityContext:
           runAsNonRoot: true
           runAsUser: 999
